@@ -1,6 +1,6 @@
 module github.com/fluktuid/go-static
 
-go 1.24.4
+go 1.25
 
 require (
 	github.com/kouhin/envflag v0.0.0-20150818174321-0e9a86061649
@@ -9,6 +9,6 @@ require (
 
 require (
 	github.com/andybalholm/brotli v1.1.1 // indirect
-	github.com/klauspost/compress v1.18.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
 )
